@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*secret*
+*password*
+/vendor/
+/node_modules/
+/public/build/
+/public/hot
+/storage/*.key
+.DS_Store
+Thumbs.db

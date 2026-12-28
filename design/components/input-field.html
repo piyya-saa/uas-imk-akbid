@@ -1,0 +1,33 @@
+<!-- COMPONENT GROUP: Input Field (Forms) -->
+
+<!-- VARIANT: Text -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+      <!-- COMPONENT: input-field-text -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Judul Kegiatan</span>
+        <input
+          type="text"
+          placeholder="Contoh: Pemeriksaan Kehamilan Gratis"
+          aria-describedby="input-field-text-1-hint"
+          class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"
+        >
+        <span id="input-field-text-1-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Gunakan judul yang ringkas dan deskriptif.</span>
+      </label>
+    </div>
+
+<!-- VARIANT: With Icon -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+      <!-- COMPONENT: input-field-icon -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Cari Kegiatan</span>
+        <div class="relative flex items-center">
+          <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-md pointer-events-none">search</span>
+          <input
+            type="search"
+            placeholder="Ketik judul atau lokasi kegiatan..."
+            class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"
+          >
+        </div>
+        <span id="input-field-icon-1-hint" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Cari berdasarkan nama program, desa, atau puskesmas.</span>
+      </label>
+    </div>
